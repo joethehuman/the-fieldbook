@@ -112,7 +112,7 @@ The tested configuration uses PostgreSQL 17, one Fieldbook instance, and the com
 
 | Component                 | Tested version                                                      |
 | ------------------------- | ------------------------------------------------------------------- |
-| Fieldbook runtime         | Node 22.23.3, pnpm 10.17.1, locked Next.js 16.3.8                   |
+| Fieldbook runtime         | Node 22.23.3, pnpm 10.17.1, locked Next.js 16.5.1                   |
 | Supabase Auth             | `supabase/gotrue:v2.197.0`                                          |
 | PostgREST                 | `postgrest/postgrest:v16.4`                                         |
 | Supabase Storage          | `supabase/storage-api:v1.81.1`                                      |
